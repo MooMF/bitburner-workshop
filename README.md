@@ -50,12 +50,15 @@ For every investigation:
 6. Try a different input or game state. Explain any remaining limitations.
 
 If you're stuck: `run workshop.js 01 --hint 1`, then `--hint 2` or `--hint 3`.
-All hints are opt-in. Within an exercise, each hint gets more specific;
-across the workshop, even the strongest hints become less prescriptive.
-The first exercise explains the programming constructs and gives exact edits
-at the strongest level. Exercise 02 offers an algorithm outline, and later
-investigations increasingly ask learners to reason from evidence and consult
-the documentation themselves. There is no penalty for requesting hints.
+All hints are opt-in. Hint 1 directs attention to the symptom; hint 2 gives a
+concept or direction. Across the workshop, these hints become less prescriptive
+as learners gain experience. The first exercise explains the programming
+constructs directly; later investigations increasingly ask learners to reason
+from evidence and consult the documentation themselves. Hint 3 is different:
+it prints a URL to a worked explanation in the separate reference repository.
+Open it when you want a full breakdown of the problem, how to fix it, how to
+verify the result and how to improve further. It is deliberately a spoiler.
+There is no penalty for requesting hints.
 
 Some game networks may not reproduce a defect naturally. The guide gives
 example inputs so you can reason about them; the offline fixtures below
@@ -66,13 +69,16 @@ reproduce the intended symptoms independently of your game.
 The workshop is driven by our actual discoveries, not a fixed progression
 walkthrough. When we encounter a bug, confusing metric or performance issue,
 we turn it into a small, isolated investigation. A new exercise must include
-an observable symptom, a reproducible input, success criteria, three progressively specific
-hints, and a test demonstrating the intended defect. It must not require
+an observable symptom, a reproducible input, success criteria, two progressively specific
+hints, a linked worked explanation (hint 3), and a test demonstrating the intended defect. It must not require
 later-game unlocks unless explicitly gated or opt-in. Start from no assumed
 coding knowledge; gradually remove scaffolding as the learner gains tools.
 Earlier hints may name constructs and show small edits, while later hints
 should point toward an experiment or concept rather than supplying a solution.
-Avoid obscure riddles: a useful hint narrows the investigation.
+Avoid obscure riddles: a useful hint narrows the investigation. Publish the
+worked explanation in the separate reference repository before adding the
+lesson. Use the matching script basename with a .md extension; explain the
+cause, the code change, how to test it and any remaining improvements.
 
 Keep gameplay spoilers, complete solutions, large operational scripts, private
 configuration, telemetry and personal data out of this repository. Use generic
