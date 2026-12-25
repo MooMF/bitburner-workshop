@@ -6,7 +6,7 @@ encountered while developing our own scripts. It is not an official game tutoria
 
 The exercises are **runnable but deliberately imperfect**. The objective is not
 to finish the game faster: it is to diagnose a problem, change the code, and
-demonstrate that your change improves it. No complete solutions are included here.
+demonstrate that your change improves it. Standalone complete solutions live separately. The first hints are deliberately generous.
 
 ## Start in the game
 
@@ -18,6 +18,10 @@ wget https://raw.githubusercontent.com/MooMF/bitburner-workshop/main/workshop.js
 run workshop.js
 run workshop.js 01
 ```
+
+No prior coding knowledge is assumed. Start with 01, even if you have never
+written a line of JavaScript. The guide explains running a program, reading
+its output, opening the editor, making a small change and trying again.
 
 Follow the instructions printed by the workshop. Each exercise is downloaded
 separately, so you decide what to explore. If you already edited a file, **don't
@@ -45,8 +49,13 @@ For every investigation:
 5. Repeat the same observation and compare it with the success criteria.
 6. Try a different input or game state. Explain any remaining limitations.
 
-If you're stuck: `run workshop.js 01 --hint 1`, then `--hint 2`.
-Hints are optional; no need to consult the reference implementation.
+If you're stuck: `run workshop.js 01 --hint 1`, then `--hint 2` or `--hint 3`.
+All hints are opt-in. Within an exercise, each hint gets more specific;
+across the workshop, even the strongest hints become less prescriptive.
+The first exercise explains the programming constructs and gives exact edits
+at the strongest level. Exercise 02 offers an algorithm outline, and later
+investigations increasingly ask learners to reason from evidence and consult
+the documentation themselves. There is no penalty for requesting hints.
 
 Some game networks may not reproduce a defect naturally. The guide gives
 example inputs so you can reason about them; the offline fixtures below
@@ -57,9 +66,13 @@ reproduce the intended symptoms independently of your game.
 The workshop is driven by our actual discoveries, not a fixed progression
 walkthrough. When we encounter a bug, confusing metric or performance issue,
 we turn it into a small, isolated investigation. A new exercise must include
-an observable symptom, a reproducible input, success criteria, two escalating
+an observable symptom, a reproducible input, success criteria, three progressively specific
 hints, and a test demonstrating the intended defect. It must not require
-later-game unlocks unless explicitly gated or opt-in.
+later-game unlocks unless explicitly gated or opt-in. Start from no assumed
+coding knowledge; gradually remove scaffolding as the learner gains tools.
+Earlier hints may name constructs and show small edits, while later hints
+should point toward an experiment or concept rather than supplying a solution.
+Avoid obscure riddles: a useful hint narrows the investigation.
 
 Keep gameplay spoilers, complete solutions, large operational scripts, private
 configuration, telemetry and personal data out of this repository. Use generic

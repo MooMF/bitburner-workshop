@@ -56,5 +56,14 @@ test("guide: exercise list, explicit hints and download instructions", async () 
     assert.match(await call([1]), /wget .*01-neighbours.js workshop-01-neighbours.js/);
     assert.match(await call(["04"]), /run workshop-04-report.js --large/);
     assert.match(await call(["05","--hint",1]), /Which input can change/);
+    assert.match(await call(["01"]), /You do not need to know JavaScript yet/);
+    assert.match(await call(["01","--hint",3]), /const found = new Set\(first\)/);
+    assert.doesNotMatch(await call(["01"]), /const found = new Set\(first\)/);
+    for (const id of ["01","02","03","04","05"]) {
+        for (const level of [1,2,3]) {
+            assert.doesNotMatch(await call([id,"--hint",level]), /Choose hint/);
+        }
+        assert.match(await call([id,"--hint",4]), /Choose hint 1, 2 or 3/);
+    }
     assert.match(await call(["99"]), /Unknown lesson/);
 });
