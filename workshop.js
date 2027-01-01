@@ -28,7 +28,7 @@ export async function main(ns) {
          hints:["Which input can change between samples, and which is assumed stable for this exercise?","Which of the counters measures work that is not producing new information?"]},
     ];
     const root = "https://raw.githubusercontent.com/MooMF/bitburner-workshop/main/";
-    const solutions = "https://github.com/MooMF/bitburner-scripts/blob/main/workshop-solutions/";
+    const solutions = "https://github.com/MooMF/bitburner-workshop/blob/main/answers-spoilers/";
     const [id, option, level] = ns.args.map(String);
     if (!id) {
         ns.tprint("BITBURNER WORKSHOP — choose an investigation");
