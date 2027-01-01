@@ -6,7 +6,7 @@ encountered while developing our own scripts. It is not an official game tutoria
 
 The exercises are **runnable but deliberately imperfect**. The objective is not
 to finish the game faster: it is to diagnose a problem, change the code, and
-demonstrate that your change improves it. Standalone complete solutions live separately. The first hints are deliberately generous.
+demonstrate that your change improves it. Worked answers and complete reference scripts live in a clearly marked spoiler folder in this repository. The first hints are deliberately generous.
 
 ## Start in the game
 
@@ -55,7 +55,8 @@ concept or direction. Across the workshop, these hints become less prescriptive
 as learners gain experience. The first exercise explains the programming
 constructs directly; later investigations increasingly ask learners to reason
 from evidence and consult the documentation themselves. Hint 3 is different:
-it prints a URL to a worked explanation in the separate reference repository.
+it prints a URL to a worked explanation in this repository's spoiler folder.
+The explanation stays collapsed until you choose to reveal it. No automation-suite checkout is required.
 Open it when you want a full breakdown of the problem, how to fix it, how to
 verify the result and how to improve further. It is deliberately a spoiler.
 There is no penalty for requesting hints.
@@ -76,12 +77,15 @@ coding knowledge; gradually remove scaffolding as the learner gains tools.
 Earlier hints may name constructs and show small edits, while later hints
 should point toward an experiment or concept rather than supplying a solution.
 Avoid obscure riddles: a useful hint narrows the investigation. Publish the
-worked explanation in the separate reference repository before adding the
-lesson. Use the matching script basename with a .md extension; explain the
+worked explanation and reference script under `answers-spoilers/` before adding the
+lesson. Keep the answer text behind a collapsed spoiler section. Use the matching
+script basename with a .md extension; explain the
 cause, the code change, how to test it and any remaining improvements.
 
-Keep gameplay spoilers, complete solutions, large operational scripts, private
-configuration, telemetry and personal data out of this repository. Use generic
+Keep worked answers and complete reference scripts exclusively within the
+`answers-spoilers/` folder. Keep later-game spoilers out of the beginner path,
+and keep large operational scripts, private configuration, telemetry and personal
+data out of this repository. Use generic
 examples. Prefer bounded, non-destructive starter scripts. A starter failing
 its stated objective is intentional, not a regression; it still must run and
 make the symptom observable.
@@ -101,8 +105,10 @@ The first five exercises are mock-tested; live integration remains unverified.
 <details>
 <summary>Optional reference implementations (spoilers)</summary>
 
-See [bitburner-scripts/workshop-solutions](https://github.com/MooMF/bitburner-scripts/tree/main/workshop-solutions)
-for separate example fixes. They are not the only possible solutions and are
-not automatically installed with the operational suite.
+See [Answers — spoilers](answers-spoilers/) for worked explanations and example
+fixes. They are not the only possible solutions and are never downloaded by the
+Workshop guide. You do not need the automation suite. If you installed an older
+version of `workshop.js`, download the guide again using the command above to
+refresh the answer links; leave your edited exercise files untouched.
 
 </details>

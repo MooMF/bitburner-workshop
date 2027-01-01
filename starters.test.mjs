@@ -61,15 +61,19 @@ test("guide: exercise list, explicit hints and download instructions", async () 
     assert.doesNotMatch(await call(["01"]), /const found = new Set\(first\)/);
     const pages = {"01":"01-neighbours.md", "02":"02-network.md", "03":"03-capacity.md", "04":"04-report.md", "05":"05-sampling.md"};
     for (const id of Object.keys(pages)) {
-        const expected = "https://github.com/MooMF/bitburner-scripts/blob/main/workshop-solutions/" + pages[id];
+        const expected = "https://github.com/MooMF/bitburner-workshop/blob/main/answers-spoilers/" + pages[id];
         assert.ok((await call([id,"--hint",3])).includes(expected));
+        const answer = await readFile(new URL("./answers-spoilers/" + pages[id], import.meta.url), "utf8");
+        assert.match(answer, /<summary>Reveal worked answer \(spoilers\)<\/summary>/);
+        assert.match(answer, /<\/details>/);
         for (const args of [[id], [id,"--hint",1], [id,"--hint",2]]) {
-            assert.doesNotMatch(await call(args), /workshop-solutions/);
+            assert.doesNotMatch(await call(args), /answers-spoilers|workshop-solutions/);
         }
         for (const level of [1,2,3]) {
             assert.doesNotMatch(await call([id,"--hint",level]), /Choose hint/);
         }
         assert.match(await call([id,"--hint",4]), /Choose hint 1, 2 or 3/);
     }
+    assert.doesNotMatch(await call([]), /answers-spoilers|workshop-solutions/);
     assert.match(await call(["99"]), /Unknown lesson/);
 });
